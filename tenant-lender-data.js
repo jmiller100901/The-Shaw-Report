@@ -1,10 +1,10 @@
-// Tenant & Lender News — Week of November 27, 2026
+// Tenant & Lender News — Week of December 4, 2026
 // Rewritten each Friday by the auto-update. Schema and limits are enforced
 // by validate-data.js — run `node validate-data.js` before committing.
 
 const TENANT_LENDER_NEWS = {
-    date: "November 27, 2026",
-    last_scan: "2026-11-27T13:30:00Z",
+    date: "December 4, 2026",
+    last_scan: "2026-12-04T13:30:00Z",
 
     // Jackson Shaw watchlist. Fixed — see WATCHLIST in validate-data.js.
     companies: [
@@ -41,23 +41,43 @@ const TENANT_LENDER_NEWS = {
     alerts: [
         {
             level: "MEDIUM",
+            company: "International Paper",
+            cat: "Tenant",
+            headline: "International Paper completes EMEA spin-off December 7 as DS Smith",
+            summary: "International Paper's board approved spinning off its EMEA packaging business as <b>DS Smith plc</b>. Holders of record on <b>December 3</b> receive shares, and the distribution is expected December 7. IP keeps about <b>19.9%</b> of the new company and stays listed on the NYSE. Its London listing ends after December 21.",
+            relevance: "A Centerpoint tenant is reshaping its corporate structure. The U.S. business remains with the NYSE-listed parent.",
+            source: "PR Newswire / Finviz",
+            date: "2026-12-03"
+        },
+        {
+            level: "MEDIUM",
             company: "Industry",
             cat: "Industry",
-            headline: "Fed decision December 9 looms as officials signal more rate hikes",
-            summary: "Fed Governor Williams said this week that higher rates may be needed over time. Markets expect a quarter-point hike at the <b>December 8-9</b> meeting, after the Fed held at <b>3.75% to 4.00%</b> in October. The 10-year Treasury yield was <b>4.91%</b> on November 24.",
+            headline: "Fed meets December 8-9 with a quarter-point hike widely expected",
+            summary: "The 10-year Treasury yield rose to <b>5.06%</b> and the 2-year to <b>4.84%</b> this week. The Fed held at 3.75% to 4.00% in October with two dissents in favor of a hike. Markets expect a hike at the December meeting. November CPI follows on <b>December 10</b>.",
             relevance: "Floating-rate borrowers across the watchlist should plan for higher debt costs. Tenants in logistics and manufacturing face the same financing pressure.",
-            source: "Dean FI / StockAnalysis",
-            date: "2026-11-23"
+            source: "Dean FI / CRE Daily",
+            date: "2026-12-03"
+        },
+        {
+            level: "MEDIUM",
+            company: "Industry",
+            cat: "Industry",
+            headline: "Indiana bank fails on apartment loans, largest U.S. failure since 2024",
+            summary: "Regulators closed United Fidelity Bank, with <b>$5.9 billion</b> in assets, on November 27. About 89% of its loans were backed by apartments. The FDIC estimates a <b>$1.83 billion</b> hit to its insurance fund. First Citizens is acquiring substantially all assets.",
+            relevance: "Regional lenders with concentrated books may tighten credit. Underwriting scrutiny is likely to rise for borrowers across the watchlist.",
+            source: "CRE Daily",
+            date: "2026-12-01"
         },
         {
             level: "GENERAL",
             company: "Industry",
             cat: "Industry",
-            headline: "Data center suppliers drive 14% of U.S. industrial leasing",
-            summary: "Cushman & Wakefield reports data center suppliers took <b>14%</b> of U.S. industrial leasing in the third quarter. They signed about <b>50 million square feet</b> through September. Dallas-Fort Worth is a top market, and Austin-San Antonio is emerging.",
-            relevance: "Demand tied to AI equipment supports industrial tenants and landlords across Texas parks. Lenders are also seeing debt access improve while equity stays cautious.",
-            source: "CRE Daily / Bisnow",
-            date: "2026-11-25"
+            headline: "DFW industrial supply stays tight at 1.4 years despite record building",
+            summary: "CoStar data shows newer logistics buildings in Houston and DFW would take about <b>1.4 years</b> of demand to fill. DFW absorbed a record <b>48.9 million square feet</b> over the past year. Mid-sized buildings of 100,000 to 200,000 square feet have about two years of supply.",
+            relevance: "Tight big-box supply supports Texas industrial landlords and their lenders. Mid-sized product leases more slowly.",
+            source: "CRE Daily / CoStar",
+            date: "2026-12-02"
         }
     ],
 
@@ -73,7 +93,6 @@ const TENANT_LENDER_NEWS = {
         "DNP Imagingcomm America",
         "Duroshox",
         "Grander Distribution",
-        "International Paper",
         "Kuehne + Nagel",
         "W Industries",
         "Xingyu Lighting",
