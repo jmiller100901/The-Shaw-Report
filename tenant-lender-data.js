@@ -1,10 +1,10 @@
-// Tenant & Lender News — Week of December 4, 2026
+// Tenant & Lender News — Week of December 11, 2026
 // Rewritten each Friday by the auto-update. Schema and limits are enforced
 // by validate-data.js — run `node validate-data.js` before committing.
 
 const TENANT_LENDER_NEWS = {
-    date: "December 4, 2026",
-    last_scan: "2026-12-04T13:30:00Z",
+    date: "December 11, 2026",
+    last_scan: "2026-12-11T13:30:00Z",
 
     // Jackson Shaw watchlist. Fixed — see WATCHLIST in validate-data.js.
     companies: [
@@ -43,41 +43,41 @@ const TENANT_LENDER_NEWS = {
             level: "MEDIUM",
             company: "International Paper",
             cat: "Tenant",
-            headline: "International Paper completes EMEA spin-off December 7 as DS Smith",
-            summary: "International Paper's board approved spinning off its EMEA packaging business as <b>DS Smith plc</b>. Holders of record on <b>December 3</b> receive shares, and the distribution is expected December 7. IP keeps about <b>19.9%</b> of the new company and stays listed on the NYSE. Its London listing ends after December 21.",
-            relevance: "A Centerpoint tenant is reshaping its corporate structure. The U.S. business remains with the NYSE-listed parent.",
-            source: "PR Newswire / Finviz",
-            date: "2026-12-03"
+            headline: "International Paper completes DS Smith spin-off and delists from London December 22",
+            summary: "International Paper finished spinning off its EMEA packaging business as <b>DS Smith plc</b> on December 7. IP keeps about <b>19.9%</b> of the new company and plans to sell the stake within 12 to 18 months. It expects to exit with about <b>$7.5 billion</b> of debt. IP will delist from the London exchange on <b>December 22</b> and stay on the NYSE. Its CEO called 2027 a \"slog\" for demand.",
+            relevance: "A Centerpoint tenant is now a North America-focused company with a cautious demand outlook. Watch for any footprint changes as it integrates.",
+            source: "Packaging Dive / PR Newswire",
+            date: "2026-12-07"
         },
         {
             level: "MEDIUM",
             company: "Industry",
             cat: "Industry",
-            headline: "Fed meets December 8-9 with a quarter-point hike widely expected",
-            summary: "The 10-year Treasury yield rose to <b>5.06%</b> and the 2-year to <b>4.84%</b> this week. The Fed held at 3.75% to 4.00% in October with two dissents in favor of a hike. Markets expect a hike at the December meeting. November CPI follows on <b>December 10</b>.",
-            relevance: "Floating-rate borrowers across the watchlist should plan for higher debt costs. Tenants in logistics and manufacturing face the same financing pressure.",
-            source: "Dean FI / CRE Daily",
-            date: "2026-12-03"
+            headline: "Fed hikes to 4%-4.25% and Dow drops 1,587 points the next day",
+            summary: "The Fed raised rates a quarter point on December 9 in a <b>12 to 0</b> vote. It signaled at least two more hikes in 2027. November CPI held at <b>3.7%</b> on Thursday. The Dow fell <b>3.1%</b> that day and the S&P 500 fell 2.9%.",
+            relevance: "Floating-rate borrowers across the watchlist face higher debt costs through 2027. A volatile market can delay refinancings and new commitments.",
+            source: "Federal Reserve / ABC News",
+            date: "2026-12-10"
         },
         {
-            level: "MEDIUM",
+            level: "LOW",
             company: "Industry",
             cat: "Industry",
-            headline: "Indiana bank fails on apartment loans, largest U.S. failure since 2024",
-            summary: "Regulators closed United Fidelity Bank, with <b>$5.9 billion</b> in assets, on November 27. About 89% of its loans were backed by apartments. The FDIC estimates a <b>$1.83 billion</b> hit to its insurance fund. First Citizens is acquiring substantially all assets.",
-            relevance: "Regional lenders with concentrated books may tighten credit. Underwriting scrutiny is likely to rise for borrowers across the watchlist.",
+            headline: "Texas industrial oversupply tops 113 million square feet as rents slip",
+            summary: "The Texas Real Estate Research Center counts more than <b>113 million square feet</b> of industrial oversupply since 2020. Warehouse vacancy is near <b>10%</b> and warehouse rent growth is 0.8%. Austin and Houston posted year-over-year rent declines in 2026.",
+            relevance: "Landlords and lenders in Texas should expect slower leasing and flat rents for warehouse product. Well-leased large boxes still trade.",
             source: "CRE Daily",
-            date: "2026-12-01"
+            date: "2026-12-09"
         },
         {
             level: "GENERAL",
-            company: "Industry",
-            cat: "Industry",
-            headline: "DFW industrial supply stays tight at 1.4 years despite record building",
-            summary: "CoStar data shows newer logistics buildings in Houston and DFW would take about <b>1.4 years</b> of demand to fill. DFW absorbed a record <b>48.9 million square feet</b> over the past year. Mid-sized buildings of 100,000 to 200,000 square feet have about two years of supply.",
-            relevance: "Tight big-box supply supports Texas industrial landlords and their lenders. Mid-sized product leases more slowly.",
-            source: "CRE Daily / CoStar",
-            date: "2026-12-02"
+            company: "DNP Imagingcomm America",
+            cat: "Tenant",
+            headline: "Dai Nippon Printing plans ¥43 billion glass substrate line in Japan",
+            summary: "The parent of a Landis Ridge tenant announced a mass-production line for glass core substrates on December 3. It plans to invest <b>¥43 billion</b> over fiscal 2026 to 2028. Operations are set to start in 2028, with mass production targeted for fiscal 2030.",
+            relevance: "The parent is investing for growth in semiconductor materials. The plan has no stated effect on the U.S. imaging business.",
+            source: "XenoSpectrum",
+            date: "2026-12-03"
         }
     ],
 
@@ -90,7 +90,6 @@ const TENANT_LENDER_NEWS = {
         "Canteen",
         "Clopay",
         "Control Panels",
-        "DNP Imagingcomm America",
         "Duroshox",
         "Grander Distribution",
         "Kuehne + Nagel",

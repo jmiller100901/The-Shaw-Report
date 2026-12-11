@@ -1,23 +1,23 @@
-// Friday Finance — Week of December 4, 2026
+// Friday Finance — Week of December 11, 2026
 // Rewritten each Friday by the auto-update. Schema and limits are enforced
 // by validate-data.js — run `node validate-data.js` before committing.
 
 const FRIDAY_FINANCE = {
-    date: "December 4, 2026",
-    date_short: "12.4.26",
+    date: "December 11, 2026",
+    date_short: "12.11.26",
 
     quote: {
-        text: "Don't look for the needle in the haystack. Just buy the haystack!",
-        author: "Jack Bogle"
+        text: "The big money is not in the buying and selling, but in the waiting.",
+        author: "Charlie Munger"
     },
 
     // 10-12 symbols. Always SPX, DJIA, IXIC. Live Finnhub data overwrites on page load.
     ticker_bar: [
-        { symbol: "SPX",   price: "7,406",   change_pct:  0.06 },
-        { symbol: "DJIA",  price: "51,157",  change_pct: -0.20 },
-        { symbol: "IXIC",  price: "24,773",  change_pct:  0.34 },
-        { symbol: "CRM",   price: "—",       change_pct:  0.00 },
-        { symbol: "TSLA",  price: "—",       change_pct:  0.00 },
+        { symbol: "SPX",   price: "7,047",   change_pct: -2.90 },
+        { symbol: "DJIA",  price: "49,149",  change_pct: -3.10 },
+        { symbol: "IXIC",  price: "—",       change_pct: -3.00 },
+        { symbol: "NVDA",  price: "—",       change_pct: -6.00 },
+        { symbol: "AVGO",  price: "—",       change_pct:  0.00 },
         { symbol: "IP",    price: "—",       change_pct:  0.00 },
         { symbol: "GFF",   price: "—",       change_pct:  0.00 },
         { symbol: "TGT",   price: "—",       change_pct:  0.00 },
@@ -28,80 +28,79 @@ const FRIDAY_FINANCE = {
 
     stories: [
         {
-            headline: "Stocks climb about 3% in a week as the Nasdaq leads a rebound",
-            body: "Wall Street extended its recovery this week, led by technology. The S&P 500 closed Thursday at <b>7,405.98</b>, up from 7,182.78 a week earlier. The Nasdaq Composite ended at <b>24,773.02</b> and the Dow at 51,156.87. Technology and industrials led the gains, and the VIX volatility index fell to <b>18.46</b> from 23.81 on November 27. Breadth was thin, though, with advancing stocks taking under half of Thursday's volume. The November jobs report lands this morning at 8:30 a.m. ET.",
-            jsc_angle: "Calmer markets help lenders and buyers commit to new deals. Industrials leading the rally is a modest positive for our sector.",
-            source: { name: "Dean FI", title: "Market Pulse, December 3, 2026", url: "https://deanfi.com/insights/marketpulse/2026-12-03/" },
-            date: "2026-12-03"
+            headline: "Fed raises rates a quarter point and signals more hikes in 2027",
+            body: "The Federal Reserve lifted its target range by 0.25 point to <b>4% to 4.25%</b> on Wednesday. The vote was <b>12 to 0</b>, with no dissents. It was the second hike in three months. The statement said inflation \"remains elevated\" and described growth as strong. Chair Kevin Warsh called inflation too high, and projections point to at least <b>two more hikes</b> in 2027. The Fed also raised the rate it pays on reserves to 4.15%.",
+            jsc_angle: "Floating-rate construction debt reprices higher with every hike. Plan for SOFR to keep climbing through 2027.",
+            source: { name: "Federal Reserve", title: "Federal Reserve issues FOMC statement, December 9, 2026", url: "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm" },
+            date: "2026-12-09"
         },
         {
-            headline: "Treasury yields jump above 5% as markets price a December Fed hike",
-            body: "The 10-year Treasury yield rose to <b>5.06%</b> this week from 4.85% on November 26. The 2-year yield climbed to <b>4.84%</b>, which shows how firmly traders expect the Fed to raise rates at its <b>December 8-9</b> meeting. The Fed held at 3.75% to 4.00% in October with two dissents in favor of a hike. A Reuters headline says the Fed will raise rates this month and again early next year. October inflation ran 4.08% for headline CPI and 2.87% for core.",
-            jsc_angle: "A hike lifts SOFR and the cost of floating-rate construction debt. A 10-year above 5% also raises the bar for permanent financing.",
-            source: { name: "Dean FI", title: "Market Pulse, December 3, 2026", url: "https://deanfi.com/insights/marketpulse/2026-12-03/" },
-            date: "2026-12-03"
+            headline: "Dow plunges 1,587 points the day after the Fed hike",
+            body: "Stocks sold off hard Thursday. The Dow fell <b>1,587 points, or 3.1%</b>, to 49,149. The S&P 500 dropped <b>2.9%</b> and the Nasdaq about 3%. November CPI showed inflation steady at <b>3.7%</b> from a year earlier. Prices fell 0.1% on the month because gasoline dropped 8.6%. Airfares are up nearly 30% from a year ago. Chip stocks led the slide, and Nvidia closed down nearly 6% on doubts about AI spending.",
+            jsc_angle: "A volatile tape can delay capital-markets deals and refinancings. Lenders also tend to widen spreads when equities fall this fast.",
+            source: { name: "ABC News", title: "Inflation stays elevated in November, Dow plunges 1,500 points", url: "https://abcnews.com/Business/inflation-report-land-day-after-fed-hikes-rates/story?id=138783443" },
+            date: "2026-12-10"
         },
         {
-            headline: "Indiana bank with $5.9 billion in assets fails on apartment loans",
-            body: "Regulators closed United Fidelity Bank on November 27. It was the seventh U.S. bank failure of 2026 and the largest since April 2024. About <b>89%</b> of its loans were backed by apartment properties, and noncurrent loans jumped from $16.7 million in June to <b>$2.16 billion</b> in September. First Citizens will take over substantially all assets and $4.5 billion in deposits. The FDIC estimates the failure will cost its fund <b>$1.83 billion</b>. Separate CRED iQ data shows bank apartment-loan delinquencies hit a 13-year high of 1.74% in the third quarter, with banks of $1 billion to $10 billion in assets hit hardest.",
-            jsc_angle: "Regional banks with concentrated books may tighten credit for all borrowers. Lenders will likely look harder at every file.",
-            source: { name: "CRE Daily", title: "United Fidelity Fails on Soured Apartment Loans, the Biggest Bank Collapse Since 2024", url: "https://www.credaily.com/newsletters/national/issue/united-fidelity-fails-on-soured-apartment-loans-the-biggest-bank-collapse-since-2024/" },
-            date: "2026-12-01"
+            headline: "Payrolls unexpectedly shrink by 6,000 as the unemployment rate dips to 4.0%",
+            body: "Employers cut <b>6,000 jobs</b> in November against a forecast gain of 86,000. Revisions took another <b>78,000</b> off September and October. The unemployment rate slipped to <b>4.0%</b> from 4.1% because the labor force shrank by 178,000. Average hourly earnings rose 0.2% on the month and 3.0% from a year ago. Transportation and warehousing lost 13,000 jobs, including 22,000 couriers and messengers. Manufacturing added 13,000.",
+            jsc_angle: "Soft warehouse and courier hiring is a caution flag for logistics tenants. Manufacturing gains are a small positive for our industrial parks.",
+            source: { name: "StockAnalysis", title: "US economy unexpectedly loses 6,000 jobs in November", url: "https://stockanalysis.com/news/us-jobs-report-november-2026/" },
+            date: "2026-12-04"
         },
         {
-            headline: "Oil swings on Gulf tanker attacks as U.S. reserve hits a 1982 low",
-            body: "Oil jumped nearly <b>5%</b> Tuesday on Middle East supply disruptions, then settled <b>$2</b> lower Thursday as traders weighed rising supply. Reports cite a projectile strike on an LNG tanker in the Strait of Hormuz and a tanker hit by a sea mine. President Trump said the U.S. is not seeking an agreement with Iran. Oil still posted its first monthly loss since June in November. U.S. strategic petroleum reserve stocks fell to their lowest level since 1982.",
-            jsc_angle: "Fuel costs hit freight and logistics tenants first and then hotel travel demand. Our tenants in transportation and distribution feel it most.",
-            source: { name: "Dean FI", title: "Market Pulse, December 3, 2026", url: "https://deanfi.com/insights/marketpulse/2026-12-03/" },
-            date: "2026-12-03"
+            headline: "International Paper completes the DS Smith spin-off and keeps a 19.9% stake",
+            body: "International Paper finished spinning off its EMEA packaging business as <b>DS Smith plc</b> on December 7. The move unwinds a deal that closed in January 2025 and was valued at more than $7 billion. IP keeps about <b>19.9%</b> of the new company and plans to sell it within 12 to 18 months. DS Smith took on €1.9 billion of debt, and IP says it has no liability for it. IP expects to exit with about <b>$7.5 billion</b> of debt and will delist from London on December 22. CEO Andy Silvernail called 2027 a \"slog\" for demand.",
+            jsc_angle: "A tenant at Centerpoint is now a North America-focused company with a leaner structure. The CEO's cautious outlook is worth noting.",
+            source: { name: "Packaging Dive", title: "International Paper finalizes separation from DS Smith", url: "https://www.packagingdive.com/news/international-paper-finalizes-separation-from-ds-smith/875713/" },
+            date: "2026-12-07"
         },
         {
-            headline: "DFW industrial supply stays tight at 1.4 years despite record building",
-            body: "Newer logistics buildings in Houston and Dallas-Fort Worth would take about <b>1.4 years</b> of demand to fill, per CoStar. That is among the tightest readings of 54 major markets. DFW absorbed a record <b>48.9 million square feet</b> over the past year after adding more than 270 million since 2020. Mid-sized buildings of 100,000 to 200,000 square feet lag, with about two years of supply in DFW. Nationally, industrial vacancy slipped to 7.2% in the third quarter as absorption of 83 million square feet beat 71 million of deliveries.",
-            jsc_angle: "Tight big-box supply and a mid-size glut mean product type and size matter more than the market name.",
-            source: { name: "CRE Daily", title: "Houston and DFW Industrial Supply Stays Tight at 1.4 Years Despite Record Building", url: "https://www.credaily.com/newsletters/texas/issue/houston-and-dfw-industrial-supply-stays-tight-at-1-4-years-despite-record-building/" },
-            date: "2026-12-02"
+            headline: "Texas industrial oversupply tops 113 million square feet as rents slip",
+            body: "Texas has more than <b>113 million square feet</b> of industrial oversupply built since 2020, according to the Texas Real Estate Research Center. Austin and San Antonio hold outsized shares. Warehouse vacancy is near <b>10%</b> and warehouse rent growth is just 0.8%, the weakest of any industrial type. Austin and Houston both posted year-over-year rent declines in 2026. Flex space is the bright spot, with rents up 1.2% statewide. Investors still pay for big, leased boxes, as a 1.2 million square foot Conroe distribution center sold for $146.9 million.",
+            jsc_angle: "Leasing speed and product type matter more than market name. Well-located, well-leased space still draws buyers.",
+            source: { name: "CRE Daily", title: "Texas Industrial Oversupply Tops 113M SF as Rents Start to Slip", url: "https://www.credaily.com/newsletters/texas/issue/texas-industrial-oversupply-tops-113m-sf-as-rents-start-to-slip/" },
+            date: "2026-12-09"
         },
         {
-            headline: "Congress passes a permitting overhaul that speeds approvals for builders",
-            body: "The House passed the Bipartisan American Affordability and Jobs Act <b>249 to 176</b> on Tuesday after the Senate approved it <b>62 to 33</b>. President Trump is expected to sign it. The bill sets a 150-day deadline for legal challenges to federally approved projects and narrows federal environmental reviews. It also requires large data center operators to cover the extra electricity costs they create. Environmental groups oppose the changes, and the benefits depend on how fast agencies and courts honor the new deadlines.",
-            jsc_angle: "Less entitlement risk for energy and data center projects supports the demand that feeds Texas industrial parks.",
-            source: { name: "CRE Daily", title: "Congress Passes a Permitting Overhaul That Reshapes How America Builds", url: "https://www.credaily.com/newsletters/national/issue/congress-passes-a-permitting-overhaul-that-reshapes-how-america-builds/" },
-            date: "2026-12-03"
+            headline: "JLL expects rate tightening to end in 2027 and premium space to stay scarce",
+            body: "JLL's 2027 outlook says long-term government bond yields, not the Fed's policy rate, drive property pricing. It expects the tightening cycle to end in 2027, with most repricing done by midyear. Capital is plentiful, and price and lender caution are the main brakes on deals. Materials, financing and labor all cost more, so new building works only where rents can rise enough to cover costs. JLL says the best-located, most efficient buildings should command the gains. The 10-year Treasury yield stood at <b>5.02%</b> on December 8.",
+            jsc_angle: "Higher construction costs and scarce premium space favor well-located projects with strong tenants.",
+            source: { name: "CRE Daily", title: "JLL's 2027 Outlook Sees Costlier Capital and a Scarcer Supply of Premium Space", url: "https://www.credaily.com/newsletters/national/issue/jlls-2027-outlook-sees-costlier-capital-and-a-scarcer-supply-of-premium-space/" },
+            date: "2026-12-09"
         }
     ],
 
     watch_next_week: [
-        { when: "Mon Dec 7", what: "<b>International Paper completes its EMEA spin-off.</b> DS Smith plc is expected to begin trading as a separate company." },
-        { when: "Tue Dec 8", what: "<b>FOMC meeting begins.</b> The decision comes December 9, and markets expect a quarter-point hike." },
-        { when: "Wed Dec 9", what: "<b>Fed decision and press conference.</b> Broadcom and Adobe also report earnings." },
-        { when: "Thu Dec 10", what: "<b>November CPI</b> at 8:30 a.m. ET, one day after the Fed decision. Costco also reports." }
+        { when: "Mon Dec 14", what: "<b>Markets reopen after Thursday's 3% selloff.</b> Watch whether chipmakers and AI names stabilize." },
+        { when: "Thu Dec 17", what: "<b>General Mills reports</b> in a pre-holiday earnings week that also brings Micron. Both give a read on consumer and chip demand." },
+        { when: "Tue Dec 22", what: "<b>International Paper delists from London.</b> The company stays on the NYSE and keeps a 19.9% stake in DS Smith." }
     ],
 
     reading_links: [
         {
-            title: "Bank Multifamily Loan Delinquencies Hit 13-Year High",
-            url: "https://www.credaily.com/newsletters/national/issue/bank-multifamily-loan-delinquencies-hit-13-year-high/",
+            title: "AI Could Erase 26.5M SF of Houston and Dallas-Fort Worth Office Demand by 2030",
+            url: "https://www.credaily.com/newsletters/texas/issue/ai-could-erase-26-5m-sf-of-houston-and-dallas-fort-worth-office-demand-by-2030/",
             source: "CRE Daily",
-            description: "CRED iQ data shows $11.7 billion of bank-held apartment loans are delinquent. Midwest banks and mid-sized lenders drive the increase."
+            description: "A Newmark model puts Houston and DFW among the hardest hit of 50 markets. It assumes only about a quarter of potential automation is adopted within five years."
         },
         {
-            title: "Houston and DFW Industrial Supply Stays Tight at 1.4 Years Despite Record Building",
-            url: "https://www.credaily.com/newsletters/texas/issue/houston-and-dfw-industrial-supply-stays-tight-at-1-4-years-despite-record-building/",
+            title: "Apartment Construction Starts Fall to Their Lowest Level Since 2012",
+            url: "https://www.credaily.com/newsletters/national/issue/apartment-construction-starts-fall-to-their-lowest-level-since-2012/",
             source: "CRE Daily",
-            description: "Why big-box space is nearly full while mid-sized buildings lag. Also covers Texas deals and troubled loans headed to December auctions."
+            description: "About 76,000 units started in the third quarter, down 63% from the 2022 peak. Texas metros are down about 42% over the past year."
         },
         {
-            title: "Congress Passes a Permitting Overhaul That Reshapes How America Builds",
-            url: "https://www.credaily.com/newsletters/national/issue/congress-passes-a-permitting-overhaul-that-reshapes-how-america-builds/",
+            title: "JLL's 2027 Outlook Sees Costlier Capital and a Scarcer Supply of Premium Space",
+            url: "https://www.credaily.com/newsletters/national/issue/jlls-2027-outlook-sees-costlier-capital-and-a-scarcer-supply-of-premium-space/",
             source: "CRE Daily",
-            description: "What the new law changes for legal challenges, environmental reviews and data center power costs."
+            description: "Why bond yields matter more than the Fed, and where JLL sees pricing power in 2027."
         }
     ],
 
     rates: {
-        "30-Day Avg SOFR":    { current: "3.937%", one_mo_ago: "3.908%", one_yr_ago: "3.993%" },
-        "10-Year Treasury":   { current: "5.070%", one_mo_ago: "4.910%", one_yr_ago: "4.090%" },
+        "30-Day Avg SOFR":    { current: "3.937%", one_mo_ago: "3.915%", one_yr_ago: "3.986%" },
+        "10-Year Treasury":   { current: "4.920%", one_mo_ago: "4.880%", one_yr_ago: "4.180%" },
         "Eff. Federal Funds": { current: "3.890%", one_mo_ago: "3.880%", one_yr_ago: "3.890%" },
         "Prime Rate":         { current: "7.000%", one_mo_ago: "7.000%", one_yr_ago: "7.000%" }
     },
@@ -110,8 +109,8 @@ const FRIDAY_FINANCE = {
     // data overwrites these on page load; keep them reasonably current.
     stocks: {
         "Indices": [
-            { company: "S&P 500",              ticker: "SPX",  price: 7405.98, day_pct:  0.06, ytd_pct:  2.5,  high_52w: 7820.00,  vs_high: -5.3, low_52w: 5101.63,  vs_low: 45.2 },
-            { company: "Dow Jones Industrial", ticker: "DJI",  price: 51156.87, day_pct: -0.20, ytd_pct: -0.4,  high_52w: 54300.00, vs_high: -5.8, low_52w: 37830.66, vs_low: 35.2 },
+            { company: "S&P 500",              ticker: "SPX",  price: 7047.00, day_pct: -2.90, ytd_pct:  2.9,  high_52w: 7820.00,  vs_high: -9.9, low_52w: 5101.63,  vs_low: 38.1 },
+            { company: "Dow Jones Industrial", ticker: "DJI",  price: 49149.00, day_pct: -3.10, ytd_pct:  2.3,  high_52w: 54300.00, vs_high: -9.5, low_52w: 37830.66, vs_low: 29.9 },
             { company: "Nasdaq Composite",     ticker: "COMP", price: 24773.02, day_pct:  0.34, ytd_pct:  0.3,  high_52w: 27693.00, vs_high: -10.5, low_52w: 15685.33, vs_low: 57.9 }
         ],
         "Industrial REITs": [
