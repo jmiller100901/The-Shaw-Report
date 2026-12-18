@@ -1,10 +1,10 @@
-// Tenant & Lender News — Week of December 11, 2026
+// Tenant & Lender News — Week of December 18, 2026
 // Rewritten each Friday by the auto-update. Schema and limits are enforced
 // by validate-data.js — run `node validate-data.js` before committing.
 
 const TENANT_LENDER_NEWS = {
-    date: "December 11, 2026",
-    last_scan: "2026-12-11T13:30:00Z",
+    date: "December 18, 2026",
+    last_scan: "2026-12-18T13:10:00Z",
 
     // Jackson Shaw watchlist. Fixed — see WATCHLIST in validate-data.js.
     companies: [
@@ -43,41 +43,31 @@ const TENANT_LENDER_NEWS = {
             level: "MEDIUM",
             company: "International Paper",
             cat: "Tenant",
-            headline: "International Paper completes DS Smith spin-off and delists from London December 22",
-            summary: "International Paper finished spinning off its EMEA packaging business as <b>DS Smith plc</b> on December 7. IP keeps about <b>19.9%</b> of the new company and plans to sell the stake within 12 to 18 months. It expects to exit with about <b>$7.5 billion</b> of debt. IP will delist from the London exchange on <b>December 22</b> and stay on the NYSE. Its CEO called 2027 a \"slog\" for demand.",
-            relevance: "A Centerpoint tenant is now a North America-focused company with a cautious demand outlook. Watch for any footprint changes as it integrates.",
-            source: "Packaging Dive / PR Newswire",
+            headline: "International Paper delists from London December 22 after DS Smith spin-off",
+            summary: "International Paper finished spinning off DS Smith plc on December 7 and keeps about <b>19.9%</b> of it. It will delist from the London exchange on <b>December 22</b> and stay on the NYSE. The company expects to exit with about $7.5 billion of debt.",
+            relevance: "A Centerpoint tenant is now a North America-focused company. Watch for any footprint changes.",
+            source: "PR Newswire",
             date: "2026-12-07"
         },
         {
             level: "MEDIUM",
             company: "Industry",
             cat: "Industry",
-            headline: "Fed hikes to 4%-4.25% and Dow drops 1,587 points the next day",
-            summary: "The Fed raised rates a quarter point on December 9 in a <b>12 to 0</b> vote. It signaled at least two more hikes in 2027. November CPI held at <b>3.7%</b> on Thursday. The Dow fell <b>3.1%</b> that day and the S&P 500 fell 2.9%.",
-            relevance: "Floating-rate borrowers across the watchlist face higher debt costs through 2027. A volatile market can delay refinancings and new commitments.",
-            source: "Federal Reserve / ABC News",
-            date: "2026-12-10"
-        },
-        {
-            level: "LOW",
-            company: "Industry",
-            cat: "Industry",
-            headline: "Texas industrial oversupply tops 113 million square feet as rents slip",
-            summary: "The Texas Real Estate Research Center counts more than <b>113 million square feet</b> of industrial oversupply since 2020. Warehouse vacancy is near <b>10%</b> and warehouse rent growth is 0.8%. Austin and Houston posted year-over-year rent declines in 2026.",
-            relevance: "Landlords and lenders in Texas should expect slower leasing and flat rents for warehouse product. Well-leased large boxes still trade.",
-            source: "CRE Daily",
-            date: "2026-12-09"
+            headline: "Hot producer prices lift odds of a January Fed hike to 83%",
+            summary: "Core producer prices rose <b>0.4%</b> in November, double forecasts. Futures now put the odds of a January Fed hike at <b>82.7%</b>, up from about 67% a week earlier. The Dow fell 786 points on Tuesday before a chip-led rebound on Thursday.",
+            relevance: "Floating-rate borrowers across the watchlist should plan for another hike. Volatile markets can delay refinancings and new commitments.",
+            source: "AP / Yahoo Finance",
+            date: "2026-12-15"
         },
         {
             level: "GENERAL",
-            company: "DNP Imagingcomm America",
-            cat: "Tenant",
-            headline: "Dai Nippon Printing plans ¥43 billion glass substrate line in Japan",
-            summary: "The parent of a Landis Ridge tenant announced a mass-production line for glass core substrates on December 3. It plans to invest <b>¥43 billion</b> over fiscal 2026 to 2028. Operations are set to start in 2028, with mass production targeted for fiscal 2030.",
-            relevance: "The parent is investing for growth in semiconductor materials. The plan has no stated effect on the U.S. imaging business.",
-            source: "XenoSpectrum",
-            date: "2026-12-03"
+            company: "Barings",
+            cat: "Lender",
+            headline: "Barings provides $130 million loan for a Nashville project",
+            summary: "Barings announced on December 9 a <b>$130 million</b> loan to AJ Capital Partners for its Wedgewood Village project in Nashville. It also announced financing for an acquisition of Integris Composites on December 10.",
+            relevance: "A lender on the company's hotel financings is actively committing capital. That is a mild positive for credit availability.",
+            source: "Barings",
+            date: "2026-12-09"
         }
     ],
 
@@ -90,6 +80,7 @@ const TENANT_LENDER_NEWS = {
         "Canteen",
         "Clopay",
         "Control Panels",
+        "DNP Imagingcomm America",
         "Duroshox",
         "Grander Distribution",
         "Kuehne + Nagel",
@@ -100,7 +91,6 @@ const TENANT_LENDER_NEWS = {
         "Fifth Third Bank",
         "Inwood National Bank",
         "Simmons Bank",
-        "Barings",
         "Hall Group",
         "PACE Equity",
         "Hartford Insurance",
