@@ -1,10 +1,10 @@
-// Tenant & Lender News — Week of December 18, 2026
+// Tenant & Lender News — Week of December 25, 2026
 // Rewritten each Friday by the auto-update. Schema and limits are enforced
 // by validate-data.js — run `node validate-data.js` before committing.
 
 const TENANT_LENDER_NEWS = {
-    date: "December 18, 2026",
-    last_scan: "2026-12-18T13:10:00Z",
+    date: "December 25, 2026",
+    last_scan: "2026-12-25T13:20:00Z",
 
     // Jackson Shaw watchlist. Fixed — see WATCHLIST in validate-data.js.
     companies: [
@@ -41,33 +41,23 @@ const TENANT_LENDER_NEWS = {
     alerts: [
         {
             level: "MEDIUM",
-            company: "International Paper",
-            cat: "Tenant",
-            headline: "International Paper delists from London December 22 after DS Smith spin-off",
-            summary: "International Paper finished spinning off DS Smith plc on December 7 and keeps about <b>19.9%</b> of it. It will delist from the London exchange on <b>December 22</b> and stay on the NYSE. The company expects to exit with about $7.5 billion of debt.",
-            relevance: "A Centerpoint tenant is now a North America-focused company. Watch for any footprint changes.",
-            source: "PR Newswire",
-            date: "2026-12-07"
-        },
-        {
-            level: "MEDIUM",
             company: "Industry",
             cat: "Industry",
-            headline: "Hot producer prices lift odds of a January Fed hike to 83%",
-            summary: "Core producer prices rose <b>0.4%</b> in November, double forecasts. Futures now put the odds of a January Fed hike at <b>82.7%</b>, up from about 67% a week earlier. The Dow fell 786 points on Tuesday before a chip-led rebound on Thursday.",
-            relevance: "Floating-rate borrowers across the watchlist should plan for another hike. Volatile markets can delay refinancings and new commitments.",
-            source: "AP / Yahoo Finance",
-            date: "2026-12-15"
+            headline: "Core inflation hits 3.4% and the 10-year yield tops 5%",
+            summary: "The Fed's preferred gauge showed prices up <b>3.8%</b> in November, with core at <b>3.4%</b>, the highest since 2023. The 10-year Treasury yield reached <b>5.03%</b> on Wednesday. Markets expect at least two more Fed hikes in 2027, and the next decision is January 27.",
+            relevance: "Floating-rate borrowers across the watchlist should plan for higher rates through 2027. Lenders may price new construction and takeout loans more cautiously.",
+            source: "StockAnalysis / AP",
+            date: "2026-12-23"
         },
         {
             level: "GENERAL",
-            company: "Barings",
-            cat: "Lender",
-            headline: "Barings provides $130 million loan for a Nashville project",
-            summary: "Barings announced on December 9 a <b>$130 million</b> loan to AJ Capital Partners for its Wedgewood Village project in Nashville. It also announced financing for an acquisition of Integris Composites on December 10.",
-            relevance: "A lender on the company's hotel financings is actively committing capital. That is a mild positive for credit availability.",
-            source: "Barings",
-            date: "2026-12-09"
+            company: "Industry",
+            cat: "Industry",
+            headline: "Industrial starts near a record while vacancy falls to 9.2%",
+            summary: "Industrial starts hit <b>362.9 million SF</b> through November, above any full year from 2023 to 2025. National vacancy fell half a point to <b>9.2%</b>. Rents on new leases are only 72 cents a foot above existing rents.",
+            relevance: "Demand is firming for industrial landlords, but new supply limits pricing power. Tenants in Jackson Shaw parks may find more competing space.",
+            source: "CRE Daily",
+            date: "2026-12-22"
         }
     ],
 
@@ -83,6 +73,7 @@ const TENANT_LENDER_NEWS = {
         "DNP Imagingcomm America",
         "Duroshox",
         "Grander Distribution",
+        "International Paper",
         "Kuehne + Nagel",
         "W Industries",
         "Xingyu Lighting",
@@ -90,6 +81,7 @@ const TENANT_LENDER_NEWS = {
         "Huntington Bank",
         "Fifth Third Bank",
         "Inwood National Bank",
+        "Barings",
         "Simmons Bank",
         "Hall Group",
         "PACE Equity",

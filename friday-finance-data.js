@@ -1,107 +1,100 @@
-// Friday Finance — Week of December 18, 2026
+// Friday Finance — Week of December 25, 2026
 // Rewritten each Friday by the auto-update. Schema and limits are enforced
 // by validate-data.js — run `node validate-data.js` before committing.
 
 const FRIDAY_FINANCE = {
-    date: "December 18, 2026",
-    date_short: "12.18.26",
+    date: "December 25, 2026",
+    date_short: "12.25.26",
 
     quote: {
-        text: "Know what you own, and know why you own it.",
-        author: "Peter Lynch"
+        text: "The four most dangerous words in investing are: 'this time it's different.'",
+        author: "John Templeton"
     },
 
     // 10-12 symbols. Always SPX, DJIA, IXIC. Live Finnhub data overwrites on page load.
     ticker_bar: [
-        { symbol: "SPX",   price: "7,197",   change_pct:  3.19 },
-        { symbol: "DJIA",  price: "48,974",  change_pct:  2.21 },
-        { symbol: "IXIC",  price: "24,420",  change_pct:  4.14 },
-        { symbol: "NVDA",  price: "—",       change_pct: 11.75 },
-        { symbol: "AMD",   price: "—",       change_pct: 11.60 },
-        { symbol: "ARM",   price: "—",       change_pct: 12.77 },
+        { symbol: "SPX",   price: "7,378",   change_pct:  0.82 },
+        { symbol: "DJIA",  price: "50,106",  change_pct:  0.65 },
+        { symbol: "IXIC",  price: "25,029",  change_pct:  1.14 },
+        { symbol: "NVDA",  price: "—",       change_pct:  4.40 },
+        { symbol: "AMD",   price: "—",       change_pct:  2.50 },
+        { symbol: "AVGO",  price: "—",       change_pct:  2.80 },
+        { symbol: "LUV",   price: "—",       change_pct:  3.80 },
+        { symbol: "AAL",   price: "—",       change_pct:  2.10 },
+        { symbol: "UAL",   price: "—",       change_pct:  2.20 },
         { symbol: "IP",    price: "—",       change_pct:  0.00 },
-        { symbol: "GFF",   price: "—",       change_pct:  0.00 },
-        { symbol: "TGT",   price: "—",       change_pct:  0.00 },
-        { symbol: "BX",    price: "—",       change_pct:  0.00 },
-        { symbol: "FITB",  price: "—",       change_pct:  0.00 },
-        { symbol: "PLD",   price: "—",       change_pct:  0.00 }
+        { symbol: "GFF",   price: "—",       change_pct:  0.00 }
     ],
 
     stories: [
         {
-            headline: "Nvidia surges 12% as Nasdaq jumps 4% and the Dow turns positive for 2026",
-            body: "Stocks rallied hard on Thursday, led by chipmakers. The Nasdaq Composite rose about <b>4%</b>, the S&P 500 gained more than 3% and the Dow climbed roughly 2%, or over 1,000 points. All 11 S&P sectors finished higher. Nvidia closed up nearly <b>12%</b> after hitting its lowest level since May 2025 earlier in the week. Reports that Anthropic is in talks to buy about $17 billion of Nvidia hardware helped the bounce. Commerce Secretary Howard Lutnick also spent more than three hours before the Senate Banking Committee on alleged chip smuggling into China. Micron reported results after the close.",
-            jsc_angle: "A single-day rebound does not repair a month of losses, so lenders may stay cautious on new deals. Calmer markets would help capital-markets timing.",
-            source: { name: "Yahoo Finance", title: "Stock market today: Nasdaq soars 4%, Dow and S&P 500 jump as Nvidia leads tech rally", url: "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html" },
-            date: "2026-12-17"
+            headline: "Core inflation hits its highest since 2023 as the Fed's hike path stays open",
+            body: "The Fed's preferred inflation gauge showed prices up <b>3.8%</b> in November from a year earlier, slightly worse than economists expected. Core prices, which strip out food and energy, rose <b>3.4%</b>, the highest since November 2023. On the month, headline prices rose 0.1% and core rose 0.2%. Consumer spending rose 0.4%, while personal income growth slowed to 0.3%. Third-quarter GDP was confirmed at a 4.3% annual pace. The Fed raised its key rate to 4.00%-4.25% on December 9 and projects two more hikes in 2027. Wall Street now expects at least two increases next year, and the next decision is January 27.",
+            jsc_angle: "Another round of hikes would lift SOFR and prime again. Floating-rate construction loans should be modeled with higher rates through 2027.",
+            source: { name: "StockAnalysis", title: "US PCE inflation eases from 3.9% to 3.8% in November as core rate climbs to 3.4%, highest since 2023", url: "https://stockanalysis.com/news/us-pce-inflation-november-2026/" },
+            date: "2026-12-23"
         },
         {
-            headline: "Stocks sink as hot core producer prices raise odds of a January Fed hike",
-            body: "The Dow fell <b>786 points, or 1.62%</b>, to 47,713 on Tuesday. The S&P 500 lost 1.3% and the Nasdaq 0.87%. Producer prices rose <b>5.7%</b> from a year earlier in November, after 6.3% in October. Core producer prices rose 0.4% on the month, double what forecasters expected. New York Fed President John Williams said higher borrowing costs will likely be needed next year. Futures put the odds of a hike at the January meeting at <b>82.7%</b>, up from about 67% a week earlier. Oil settled near a four-month low, and energy was the worst S&P sector.",
-            jsc_angle: "Another hike would push SOFR and prime higher again. Floating-rate construction loans should be modeled with a January increase.",
-            source: { name: "AP via News Tribune", title: "Oracle jumps but US stocks close down as energy", url: "https://www.newstribune.com/news/2026/dec/16/oracle-jumps-but-us-stocks-close-down-as-energy/" },
-            date: "2026-12-15"
+            headline: "The 10-year Treasury yield climbs above 5%, up from 4.84% a week earlier",
+            body: "The 10-year Treasury yield reached <b>5.03%</b> on Wednesday, up from 5.02% the day before and <b>4.84%</b> a little over a week earlier. Yields are near their recent highs. That has pushed mortgage rates up and hurt housing. New home sales unexpectedly weakened in November. Orders for durable goods also fell more than expected. Even so, stocks rose, with the S&P 500 up about 0.8% after its first loss in five days.",
+            jsc_angle: "A 5% benchmark raises the cost of permanent takeout financing, not just construction debt. Buyers and lenders will price that in on every industrial deal.",
+            source: { name: "AP via Korea Times", title: "Wall Street drifts higher in its last full day of trading this week", url: "https://koreatimes.co.kr/world/20261224/wall-street-drifts-higher-in-its-last-full-day-of-trading-this-week" },
+            date: "2026-12-23"
         },
         {
-            headline: "ECB hikes to 2.75% for the third time this year and lifts inflation forecasts",
-            body: "The European Central Bank raised its deposit rate by 0.25 point to <b>2.75%</b> on Thursday. That is the highest level since early 2025. The bank now sees inflation at <b>3.1%</b> in 2027, up from 2.5% in its September forecast. It does not see the 2% target until 2029. Growth is forecast at 1.1% this year and 1.4% a year from 2027. Markets scaled back bets on more tightening in 2027, citing weaker growth and high public debt. Pablo Hernández de Cos is expected to succeed Christine Lagarde next year.",
-            jsc_angle: "Global central banks are tightening together, which limits any relief from falling long-term yields. Expect higher financing costs to persist.",
-            source: { name: "Trading Economics", title: "ECB Raises Rates as Expected as Inflation Risks Mount", url: "https://tradingeconomics.com/euro-area/interest-rate/news/582770" },
-            date: "2026-12-17"
+            headline: "Congress passes chip export curbs 331-0 and chip stocks sell off",
+            body: "The House passed the Export Controls Modernization Act of 2026 by <b>331-0</b> on December 21. The Senate had already approved it, so it now goes to President Trump. The bill would bar licensing of the most powerful data center AI chips to China. It also requires 15 days' notice to Congress before other advanced chip licenses and adds a location-verification feature to exported chips. Nvidia fell about <b>4.6%</b> on Tuesday and the Nasdaq dropped more than 1%. China's Ministry of Commerce warned it would take countermeasures. Chip stocks bounced on Wednesday, with Nvidia up 4.4%.",
+            jsc_angle: "Tech-driven swings feed into credit sentiment and deal timing. Direct exposure for a logistics and manufacturing landlord is limited.",
+            source: { name: "StockAnalysis", title: "Nvidia falls 4.7% premarket and AMD drops 4.8% as House sends chip export curbs to Trump", url: "https://stockanalysis.com/news/chip-stocks-fall-house-export-bill/" },
+            date: "2026-12-22"
         },
         {
-            headline: "Lennar profit falls 97% as the CEO says the housing market keeps deteriorating",
-            body: "Lennar reported fiscal fourth-quarter net earnings of <b>$14 million</b>, down 97% from $490 million a year earlier. Adjusted earnings were $0.79 a share against expectations near $1.43. Revenue fell 18% to <b>$7.65 billion</b> and new orders dropped 20%. Gross margin on home sales was 12.2%, including $163 million in community write-downs. The builder will give very limited guidance for 2027 and expects about 70,000 deliveries, down from 77,670. Shares fell about 8% after hours.",
-            jsc_angle: "Weak housing shows how high rates and costs squeeze construction economics. It is a caution flag for any floating-rate builder.",
-            source: { name: "StockAnalysis", title: "Lennar Q4 profit falls 97% to $14M and misses forecasts as new orders drop 20%", url: "https://stockanalysis.com/news/len-q4-fy2026-earnings-miss/" },
-            date: "2026-12-16"
+            headline: "U.S. and China extend their trade truce six months, to July 10",
+            body: "Treasury Secretary Scott Bessent said the two countries agreed to extend their trade truce to <b>July 10</b>. In a joint statement with Trade Representative Jamieson Greer, he said the extension avoids unnecessary disruption to the economy. The S&P 500 closed Wednesday at <b>7,378.44</b>, the Dow at 50,106.46 and the Nasdaq at 25,028.96. Brent crude fell 3.5% after President Trump said there is no immediate plan for new military action against Iran. Airline stocks rose, led by Southwest at 3.8%.",
+            jsc_angle: "Tariff stability through mid-year helps import-dependent tenants plan inventory and space. It also supports Texas port and logistics volumes.",
+            source: { name: "Commonwealth Bank (AAP)", title: "Chip stocks rebound to lift Wall Street before Christmas", url: "https://www.commbank.com.au/articles/newsroom/2026/12/chip-stocks-rebound-lift-wall-street.html" },
+            date: "2026-12-23"
         },
         {
-            headline: "Oracle jumps 10% on AI contracts while Wall Street cuts index targets",
-            body: "Oracle rose <b>9.9%</b> on Tuesday, the best gain in the S&P 500. It gave a stronger revenue forecast and cited <b>$42 billion</b> in new contracts with Google and Meta. The rally did not spread to other tech names, and the semiconductor index closed down 0.5%. J.P. Morgan cut its S&P 500 target to 7,700. Jefferies cut its target to 8,200 from 9,000. The S&P 500 was down 6.1% for December at that close, on track for a fourth straight monthly decline. Nvidia was about 50% below its early-October record.",
-            source: { name: "AP via News Tribune", title: "Oracle jumps but US stocks close down as energy", url: "https://www.newstribune.com/news/2026/dec/16/oracle-jumps-but-us-stocks-close-down-as-energy/" },
-            date: "2026-12-15"
-        },
-        {
-            headline: "Jobless claims drop to 181,000, well below forecasts, as continuing claims rise",
-            body: "Initial jobless claims fell by 14,000 to <b>181,000</b> in the week ended December 12. Economists had expected about 195,000. Continuing claims rose by 30,000 to <b>1.65 million</b>. Layoffs remain low, but people who lose jobs are taking longer to find new ones. The report follows a November payroll report that showed a loss of 6,000 jobs.",
-            jsc_angle: "Low layoffs help tenant stability, while slow hiring keeps demand for new space cautious.",
-            source: { name: "Yahoo Finance", title: "Stock market today: Nasdaq soars 4%, Dow and S&P 500 jump as Nvidia leads tech rally", url: "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html" },
-            date: "2026-12-17"
+            headline: "Industrial construction starts near a record 400 million square feet",
+            body: "Industrial starts reached <b>362.9 million SF</b> through November, more than any full year from 2023 to 2025. Space under construction rose to 512.6 million SF, up 43% since January. About one-fifth of starts are data centers. National vacancy fell half a point to <b>9.2%</b>, and in-place rents rose 5.6% from a year earlier. New leases averaged only 72 cents a foot above existing rents, the thinnest premium Yardi has recorded this decade. Industrial sales reached $96 billion through November.",
+            jsc_angle: "Tight pricing power on new leases means rent growth will come mostly from renewals. New supply is back, so lease-up speed matters.",
+            source: { name: "CRE Daily", title: "Industrial Construction Rebounds With 363M SF of Starts", url: "https://www.credaily.com/briefs/industrial-construction-rebounds-with-363m-sf-of-starts/" },
+            date: "2026-12-22"
         }
     ],
 
     watch_next_week: [
-        { when: "Mon Dec 21", what: "<b>Markets open after a volatile week.</b> Watch whether the chip rebound holds and how Micron's results are received." },
-        { when: "Tue Dec 22", what: "<b>International Paper delists from London.</b> The company stays on the NYSE and keeps a 19.9% stake in DS Smith." },
-        { when: "Wed Dec 23", what: "<b>PCE inflation and third-quarter GDP</b> are listed for this date on one market calendar. Confirm timing with BEA before relying on it." },
-        { when: "Fri Dec 25", what: "<b>U.S. markets are closed for Christmas.</b> Trading resumes Monday Dec 28." }
+        { when: "Mon Dec 28", what: "<b>U.S. markets reopen.</b> Watch whether chips hold their rebound after the China export bill and whether the 10-year stays above 5%." },
+        { when: "Wed Dec 30", what: "<b>Fed minutes from the December 9 meeting.</b> Look for detail on how many 2027 hikes officials expect." },
+        { when: "Fri Jan 1", what: "<b>U.S. markets closed for New Year's Day.</b> The chip export bill still awaits the president's signature." },
+        { when: "Wed Jan 27", what: "<b>FOMC decision.</b> Futures put the odds of a quarter-point hike near 83% at last count." }
     ],
 
     reading_links: [
         {
-            title: "Industrial Absorption Hits 83M SF, the Strongest Quarter Since 2022",
-            url: "https://www.credaily.com/newsletters/national/issue/industrial-absorption-hits-83m-sf-the-strongest-quarter-since-2022/",
+            title: "Industrial Construction Rebounds as Starts Near a Record 400M SF",
+            url: "https://www.credaily.com/newsletters/national/issue/industrial-construction-rebounds-as-starts-near-a-record-400m-sf/",
             source: "CRE Daily",
-            description: "Colliers says third-quarter absorption beat deliveries and pushed national vacancy down to 7.2%. Dallas-Fort Worth led all markets with 15.4M SF absorbed."
+            description: "Yardi and Colliers data on the pipeline, vacancy and the thin rent premium on new leases."
         },
         {
-            title: "Apartment Construction Starts Fall to Their Lowest Level Since 2012",
-            url: "https://www.credaily.com/newsletters/national/issue/apartment-construction-starts-fall-to-their-lowest-level-since-2012/",
+            title: "Houston and DFW Industrial Supply Stays Tight at 1.4 Years Despite Record Building",
+            url: "https://www.credaily.com/newsletters/texas/issue/houston-and-dfw-industrial-supply-stays-tight-at-1-4-years-despite-record-building/",
             source: "CRE Daily",
-            description: "About 76,000 units started in the third quarter, down 63% from the 2022 peak. Texas metros are down about 42% over the past year."
+            description: "CoStar data show DFW absorbed a record 48.9M SF over the past year. Mid-sized buildings lag big boxes badly."
         },
         {
-            title: "AI Could Erase 26.5M SF of Houston and Dallas-Fort Worth Office Demand by 2030",
-            url: "https://www.credaily.com/newsletters/texas/issue/ai-could-erase-26-5m-sf-of-houston-and-dallas-fort-worth-office-demand-by-2030/",
-            source: "CRE Daily",
-            description: "A Newmark model puts Houston and DFW among the hardest hit of 50 markets. It assumes only about a quarter of potential automation is adopted within five years."
+            title: "Dallas-Fort Worth Industrial Market Report, Q3 2026",
+            url: "https://www.matthews.com/insights/dallas-fort-worth-industrial-market-report-q3-2026",
+            source: "Matthews",
+            description: "Vacancy fell to 7.8% and absorption nearly tripled from a year earlier. Cap rates have risen two quarters in a row to 6.03%."
         }
     ],
 
     rates: {
-        "30-Day Avg SOFR":    { current: "3.996%", one_mo_ago: "3.920%", one_yr_ago: "3.928%" },
-        "10-Year Treasury":   { current: "4.900%", one_mo_ago: "5.120%", one_yr_ago: "4.150%" },
+        "30-Day Avg SOFR":    { current: "4.057%", one_mo_ago: "3.925%", one_yr_ago: "3.865%" },
+        "10-Year Treasury":   { current: "5.020%", one_mo_ago: "4.920%", one_yr_ago: "4.170%" },
         "Eff. Federal Funds": { current: "4.140%", one_mo_ago: "3.880%", one_yr_ago: "3.640%" },
         "Prime Rate":         { current: "7.250%", one_mo_ago: "7.000%", one_yr_ago: "6.750%" }
     },
@@ -110,9 +103,9 @@ const FRIDAY_FINANCE = {
     // data overwrites these on page load; keep them reasonably current.
     stocks: {
         "Indices": [
-            { company: "S&P 500",              ticker: "SPX",  price: 7196.60, day_pct:  3.19, ytd_pct:  5.1,  high_52w: 7820.00,  vs_high: -8.0, low_52w: 5101.63,  vs_low: 41.1 },
-            { company: "Dow Jones Industrial", ticker: "DJI",  price: 48973.79, day_pct:  2.21, ytd_pct:  1.9,  high_52w: 54300.00, vs_high: -9.8, low_52w: 37830.66, vs_low: 29.5 },
-            { company: "Nasdaq Composite",     ticker: "COMP", price: 24420.18, day_pct:  4.14, ytd_pct:  5.1,  high_52w: 27693.00, vs_high: -11.8, low_52w: 15685.33, vs_low: 55.7 }
+            { company: "S&P 500",              ticker: "SPX",  price: 7378.44, day_pct:  0.82, ytd_pct:  7.8,  high_52w: 7820.00,  vs_high: -5.7, low_52w: 5101.63,  vs_low: 44.6 },
+            { company: "Dow Jones Industrial", ticker: "DJI",  price: 50106.46, day_pct:  0.65, ytd_pct:  4.2,  high_52w: 54300.00, vs_high: -7.7, low_52w: 37830.66, vs_low: 32.5 },
+            { company: "Nasdaq Composite",     ticker: "COMP", price: 25028.96, day_pct:  1.14, ytd_pct:  7.7,  high_52w: 27693.00, vs_high: -9.6, low_52w: 15685.33, vs_low: 59.6 }
         ],
         "Industrial REITs": [
             { company: "Prologis",             ticker: "PLD",  price: 131.20, day_pct:  0.20, ytd_pct:   1.8, high_52w: 151.00, vs_high: -13.1, low_52w: 103.02, vs_low: 27.4 },
@@ -154,8 +147,8 @@ const FRIDAY_FINANCE = {
             { company: "GXO Logistics",            ticker: "GXO",   price: 50.60,  day_pct:  0.20, ytd_pct:   1.6, high_52w: 66.85,  vs_high: -24.3, low_52w: 30.46,  vs_low:  66.1 },
             { company: "Marriott International",   ticker: "MAR",   price: 398.30, day_pct:  0.23, ytd_pct:  24.5, high_52w: 398.30, vs_high:   0.0, low_52w: 205.40, vs_low:  93.9 },
             { company: "Hilton Worldwide",         ticker: "HLT",   price: 326.80, day_pct:  0.20, ytd_pct:   3.6, high_52w: 340.00, vs_high:  -3.9, low_52w: 201.15, vs_low:  62.5 },
-            { company: "American Airlines",        ticker: "AAL",   price: 16.30,  day_pct: -1.20, ytd_pct:  23.9, high_52w: 16.90,  vs_high:  -3.6, low_52w: 8.92,   vs_low:  82.7 },
-            { company: "Southwest Airlines",       ticker: "LUV",   price: 45.80,  day_pct: -1.07, ytd_pct:  15.6, high_52w: 55.11,  vs_high: -16.9, low_52w: 23.82,  vs_low:  92.3 },
+            { company: "American Airlines",        ticker: "AAL",   price: 16.30,  day_pct:  2.10, ytd_pct:  23.9, high_52w: 16.90,  vs_high:  -3.6, low_52w: 8.92,   vs_low:  82.7 },
+            { company: "Southwest Airlines",       ticker: "LUV",   price: 45.80,  day_pct:  3.80, ytd_pct:  15.6, high_52w: 55.11,  vs_high: -16.9, low_52w: 23.82,  vs_low:  92.3 },
             { company: "Las Vegas Sands",          ticker: "LVS",   price: 50.90,  day_pct:  0.20, ytd_pct:  -8.2, high_52w: 70.45,  vs_high: -27.7, low_52w: 30.18,  vs_low:  68.7 },
             { company: "TSMC",                     ticker: "TSM",   price: 378.40, day_pct: -0.95, ytd_pct:   6.5, high_52w: 421.97, vs_high: -10.4, low_52w: 190.03, vs_low:  99.2 },
             { company: "Delta Air Lines",          ticker: "DAL",   price: 91.80,  day_pct: -0.65, ytd_pct:  34.0, high_52w: 92.10,  vs_high:  -0.3, low_52w: 36.56,  vs_low: 151.1 },
