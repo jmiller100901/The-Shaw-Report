@@ -1,10 +1,10 @@
-// Tenant & Lender News — Week of December 25, 2026
+// Tenant & Lender News — Week of January 1, 2027
 // Rewritten each Friday by the auto-update. Schema and limits are enforced
 // by validate-data.js — run `node validate-data.js` before committing.
 
 const TENANT_LENDER_NEWS = {
-    date: "December 25, 2026",
-    last_scan: "2026-12-25T13:20:00Z",
+    date: "January 1, 2027",
+    last_scan: "2027-01-01T13:12:00Z",
 
     // Jackson Shaw watchlist. Fixed — see WATCHLIST in validate-data.js.
     companies: [
@@ -43,21 +43,31 @@ const TENANT_LENDER_NEWS = {
             level: "MEDIUM",
             company: "Industry",
             cat: "Industry",
-            headline: "Core inflation hits 3.4% and the 10-year yield tops 5%",
-            summary: "The Fed's preferred gauge showed prices up <b>3.8%</b> in November, with core at <b>3.4%</b>, the highest since 2023. The 10-year Treasury yield reached <b>5.03%</b> on Wednesday. Markets expect at least two more Fed hikes in 2027, and the next decision is January 27.",
-            relevance: "Floating-rate borrowers across the watchlist should plan for higher rates through 2027. Lenders may price new construction and takeout loans more cautiously.",
-            source: "StockAnalysis / AP",
-            date: "2026-12-23"
+            headline: "Hawkish Fed minutes lift January hike odds to 85%",
+            summary: "Minutes of the December 8-9 Fed meeting showed almost all officials expect more rate hikes, and a couple favored a half-point move. CME data put the odds of a January hike at <b>85%</b>. The 10-year Treasury yield ended the week near <b>5.06%</b>, and the next Fed decision is January 27.",
+            relevance: "Floating-rate borrowers across the watchlist should plan for higher rates into 2027. Lenders may price new construction and takeout loans more cautiously.",
+            source: "AP / Federal Reserve",
+            date: "2026-12-30"
+        },
+        {
+            level: "LOW",
+            company: "Industry",
+            cat: "Industry",
+            headline: "Oil jumps 7% on Iran strike reports, lifting fuel costs for logistics",
+            summary: "Brent crude rose about <b>7%</b> to near $90 a barrel on Thursday after reports that President Trump is weighing new strikes on Iran. Brent is up <b>48%</b> for 2026.",
+            relevance: "Higher diesel costs squeeze logistics and distribution tenants. Persistent oil strength also keeps rate pressure on borrowers.",
+            source: "Korea Times",
+            date: "2026-12-31"
         },
         {
             level: "GENERAL",
             company: "Industry",
             cat: "Industry",
-            headline: "Industrial starts near a record while vacancy falls to 9.2%",
-            summary: "Industrial starts hit <b>362.9 million SF</b> through November, above any full year from 2023 to 2025. National vacancy fell half a point to <b>9.2%</b>. Rents on new leases are only 72 cents a foot above existing rents.",
-            relevance: "Demand is firming for industrial landlords, but new supply limits pricing power. Tenants in Jackson Shaw parks may find more competing space.",
-            source: "CRE Daily",
-            date: "2026-12-22"
+            headline: "Dallas leads the nation in industrial rent growth at 7.9%",
+            summary: "Dallas industrial rents rose <b>7.9%</b> from a year earlier in November, the fastest of any major metro. About <b>39.4 million SF</b> is under construction locally. National vacancy is 9.2%.",
+            relevance: "Rent momentum supports Texas industrial landlords. A large local pipeline still means competition for tenants.",
+            source: "REjournals / CommercialCafe",
+            date: "2026-12-29"
         }
     ],
 
